@@ -16,7 +16,7 @@ public class FundingIssue {
     @OneToOne
     private  Transaction transaction;
     @ManyToOne
-    private ClientServiceAgent serviceAgent;
+    private ClientServiceAgent agent;
     private String issueDescription;
     private FundingIssueStatus issueStatus;
     private LocalDateTime createdAt;

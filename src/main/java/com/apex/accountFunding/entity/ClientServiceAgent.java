@@ -20,6 +20,4 @@ public class ClientServiceAgent {
     private String email;
     private Long phoneNumber;
 
-
-
 }

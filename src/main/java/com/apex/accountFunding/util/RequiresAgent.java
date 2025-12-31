@@ -1,6 +1,6 @@
 package com.apex.accountFunding.util;
 
-import com.apex.accountFunding.enums.FundingIssueType;
+import com.apex.accountFunding.fundingIssue.enums.FundingIssueType;
 
 public class RequiresAgent {
     public boolean requiresAgent(FundingIssueType type) {

@@ -1,6 +1,6 @@
 package com.apex.accountFunding.util;
 
-import com.apex.accountFunding.enums.FundingMethod;
+import com.apex.accountFunding.fundingIssue.enums.FundingMethod;
 
 import java.text.SimpleDateFormat;
 import java.util.Date;
@@ -30,7 +30,6 @@ public class ReferenceIdGenerator {
 
         return sb.toString();
     }
-
 
 
 }

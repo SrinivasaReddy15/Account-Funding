@@ -5,7 +5,7 @@ import lombok.Setter;
 
 @Getter
 @Setter
-public class ResponseStructure<T>{
+public class ResponseStructure<T> {
     private String message;
     private int statusCode;
     private T data;
